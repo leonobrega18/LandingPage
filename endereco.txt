@@ -1,3 +1,6 @@
 Versionamento no git
 Hospedagem no cloudfare
 https://landingpage.leo-nobrega.workers.dev/
+
+
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjEjazFwNiYAxXfyqACHYYFKaMQFnoECBAQAQ&url=https%3A%2F%2Fbusiness.google.com%2Fadd&usg=AOvVaw3Q669BAlxikmC5-mLSIj_3&opi=89978449
